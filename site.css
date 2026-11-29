@@ -10,3 +10,17 @@
 .site-nav i{margin-left:4px}
 @media(max-width:800px){.site-footer .footer-main{grid-template-columns:1fr 1fr;gap:30px}}
 @media(max-width:560px){.site-footer .footer-main{grid-template-columns:1fr 1fr;gap:28px 18px}.footer-brand{grid-column:1/-1}.footer-column:last-child{grid-column:1/-1}}
+/* Focused storefront hero */
+.simple-hero{margin-top:28px;margin-bottom:82px;background:var(--yellow);border-radius:14px;min-height:600px;display:flex;flex-direction:column;justify-content:space-between;padding:28px 42px 25px}
+.simple-hero-inner{padding:65px 0 50px;max-width:870px}
+.simple-hero .hero-overline{display:flex;align-items:center;gap:10px;margin:0 0 24px}
+.simple-hero .new-star{font-size:12px}
+.simple-hero h1{font:700 clamp(54px,7.4vw,104px)/.99 Georgia,'Times New Roman',serif;letter-spacing:-.065em;margin:0 0 28px}
+.simple-hero h1 em{font-weight:400}
+.simple-hero-sub{font-size:19px;max-width:570px;margin:0 0 30px}
+.simple-hero-actions{display:flex;align-items:center;gap:28px;font:700 13px Grandview,'Segoe UI',sans-serif}
+.simple-hero-actions .hero-button{gap:12px}
+.simple-hero-bottom{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #ae901d;padding-top:16px;font:800 11px Grandview,'Segoe UI',sans-serif;letter-spacing:.08em}
+.simple-hero-bottom a{text-decoration:none}
+.simple-hero-bottom a:hover{text-decoration:underline}
+@media(max-width:700px){.simple-hero{min-height:590px;padding:23px;margin-top:15px;margin-bottom:48px}.simple-hero-inner{padding:60px 0 35px}.simple-hero h1{font-size:clamp(45px,9.2vw,68px)}.simple-hero-sub{font-size:16px}.simple-hero-bottom{flex-wrap:wrap}.simple-hero-actions{align-items:flex-start;flex-direction:column;gap:18px}}
