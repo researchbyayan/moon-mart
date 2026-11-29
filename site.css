@@ -24,3 +24,11 @@
 .simple-hero-bottom a{text-decoration:none}
 .simple-hero-bottom a:hover{text-decoration:underline}
 @media(max-width:700px){.simple-hero{min-height:590px;padding:23px;margin-top:15px;margin-bottom:48px}.simple-hero-inner{padding:60px 0 35px}.simple-hero h1{font-size:clamp(45px,9.2vw,68px)}.simple-hero-sub{font-size:16px}.simple-hero-bottom{flex-wrap:wrap}.simple-hero-actions{align-items:flex-start;flex-direction:column;gap:18px}}
+/* Brand typography: Grandview when available, with Bahnschrift as its DIN-style fallback. */
+body{font-family:'Segoe UI',Arial,sans-serif}
+.header-side,.site-nav a,.hero-overline,.simple-hero-bottom,.simple-hero-actions,.footer-column h3,.footer-bottom,.footer-local{font-family:Grandview,Bahnschrift,'Segoe UI',sans-serif}
+.simple-hero h1{font-family:Bahnschrift,'Segoe UI',Arial,sans-serif;font-size:clamp(50px,6.5vw,88px);font-weight:700;line-height:1.02;letter-spacing:-.05em}
+.simple-hero h1 em{font-style:normal;font-weight:400;letter-spacing:-.045em}
+.simple-hero-sub{font-family:'Segoe UI',Arial,sans-serif;font-weight:400;line-height:1.5}
+.footer-column .footer-hours{font-family:Grandview,Bahnschrift,'Segoe UI',sans-serif;font-size:19px;font-weight:700}
+@media(max-width:700px){.simple-hero h1{font-size:clamp(43px,9vw,66px);letter-spacing:-.055em}}
