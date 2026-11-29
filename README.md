@@ -1,27 +1,24 @@
 # Moon Mart
 
-A small static prototype for Moon Mart: a public-facing store landing page at `/` and the employee scheduling and time clock interface at `/admin/`. The supplied Moon Mart logo is used as provided, cropped to remove its white page background. The store page carries the supplied tagline, Kirksville address, hours, and phone number.
+A static Moon Mart storefront and a shift calendar prototype at `/admin/`.
 
-## Run it
+## Shift calendar
 
-Open `index.html` in a browser, or start a local static server in this directory:
+The calendar opens blank with seven days displayed, currently 8 AM to 8 PM. Store hours can be changed. Team members are Amber, Ayan, Riyad, Tanvir, and Ashraf. No shifts are preloaded because the schedule has not been supplied yet.
+
+Any person using the same browser can add, edit, or delete a daily shift record. Records can be opened by day, and the team view shows each person's recorded hours and the next Friday payday date. Start and end times use 30-minute increments.
+
+Data currently lives in browser local storage. It does not sync between people or devices. A shared database and access rules are required before the team can use it as one live record system. This prototype does not calculate pay.
+
+## Run locally
 
 ```sh
 python -m http.server 8000
 ```
 
-Then visit `http://localhost:8000/` and `http://localhost:8000/admin/`.
+Open `http://localhost:8000/` and `http://localhost:8000/admin/`.
 
-## Prototype behavior
+## Live site
 
-- Weekly team roster and an individual employee view
-- Add, edit, or remove shifts from the calendar
-- Start/end choices are in 30-minute increments; overlapping shifts are caught
-- Week navigation, current week, schedule totals, and a simple clock in/out interaction
-- Schedule, selected profile, and clock state are kept in the current browser's local storage
-
-This is a front-end prototype. It has no sign-in, shared database, manager permissions, or payroll connection. Each browser/device keeps its own changes; use a real backend and authentication before relying on it for staff scheduling or timekeeping.
-
-## Hosting
-
-The `/admin/` path keeps the team tool short and under the same site. For GitHub Pages' repository hosting mode, the Pages base address is `https://researchbyayan.github.io/moon-mart/` and the team tool lives under `/moon-mart/admin/`. A shorter custom domain would need to be configured on the GitHub repository separately.
+- Storefront: https://researchbyayan.github.io/moon-mart/
+- Shift calendar: https://researchbyayan.github.io/moon-mart/admin/
