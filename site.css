@@ -32,3 +32,10 @@ body{font-family:'Segoe UI',Arial,sans-serif}
 .simple-hero-sub{font-family:'Segoe UI',Arial,sans-serif;font-weight:400;line-height:1.5}
 .footer-column .footer-hours{font-family:Grandview,Bahnschrift,'Segoe UI',sans-serif;font-size:19px;font-weight:700}
 @media(max-width:700px){.simple-hero h1{font-size:clamp(43px,9vw,66px);letter-spacing:-.055em}}
+/* Centered, two-level storefront statement. */
+.header-inner{display:flex;justify-content:center}
+.simple-hero{background:linear-gradient(145deg,#f2dfbb 0%,#e2bf8e 50%,#d2a873 100%);min-height:580px;margin-top:28px;margin-bottom:80px;padding:58px 34px;display:flex;align-items:center;justify-content:center;text-align:center;border-radius:12px}
+.simple-hero h1{display:flex;flex-direction:column;align-items:center;gap:24px;width:100%;margin:0;line-height:1.1}
+.simple-hero .hero-lead{display:block;max-width:860px;color:#3c2d20;font:500 clamp(21px,2.5vw,32px)/1.35 'Segoe UI',Arial,sans-serif;letter-spacing:-.025em;text-shadow:1px 2px 2px rgba(65,39,17,.12)}
+.simple-hero h1 em{display:block;color:#080808;font:italic 700 clamp(47px,7.6vw,104px)/1.03 Georgia,'Times New Roman',serif;letter-spacing:-.055em;text-shadow:3px 3px 0 #b78b5c,7px 8px 14px rgba(49,28,10,.19)}
+@media(max-width:700px){.simple-hero{min-height:500px;margin-top:16px;margin-bottom:48px;padding:40px 18px}.simple-hero h1{gap:20px}.simple-hero .hero-lead{font-size:clamp(20px,5vw,27px)}.simple-hero h1 em{font-size:clamp(43px,10vw,65px);letter-spacing:-.06em;text-shadow:2px 2px 0 #b78b5c,5px 6px 12px rgba(49,28,10,.17)}}
