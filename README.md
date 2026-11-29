@@ -1,6 +1,6 @@
 # Moon Mart
 
-A small static prototype for Moon Mart: a public-facing store landing page at `/` and the employee scheduling and time clock interface at `/admin/`.
+A small static prototype for Moon Mart: a public-facing store landing page at `/` and the employee scheduling and time clock interface at `/admin/`. The supplied Moon Mart logo is used as provided, cropped to remove its white page background. The store page carries the supplied tagline, Kirksville address, hours, and phone number.
 
 ## Run it
 
