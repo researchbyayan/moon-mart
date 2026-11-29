@@ -1,24 +1,7 @@
 # Moon Mart
 
-A static Moon Mart storefront and a shift calendar prototype at `/admin/`.
+Moon Mart storefront at `https://researchbyayan.github.io/moon-mart/`. The `admin/` link opens the shared shift calendar hosted at `https://moon-mart-shifts.tinklingpheasant5.chatgpt.site/admin/`.
 
-## Shift calendar
+The shift calendar starts blank and covers all seven days, initially 8 AM to 8 PM. The team is Amber, Ayan, Riyad, Tanvir, and Ashraf. The schedule will be added later. Anyone with the link can add, edit, and delete daily shift records. Records, store hours, and per-person totals are shared across devices. The team view shows the next Friday as the payday date but does not calculate pay.
 
-The calendar opens blank with seven days displayed, currently 8 AM to 8 PM. Store hours can be changed. Team members are Amber, Ayan, Riyad, Tanvir, and Ashraf. No shifts are preloaded because the schedule has not been supplied yet.
-
-Any person using the same browser can add, edit, or delete a daily shift record. Records can be opened by day, and the team view shows each person's recorded hours and the next Friday payday date. Start and end times use 30-minute increments.
-
-Data currently lives in browser local storage. It does not sync between people or devices. A shared database and access rules are required before the team can use it as one live record system. This prototype does not calculate pay.
-
-## Run locally
-
-```sh
-python -m http.server 8000
-```
-
-Open `http://localhost:8000/` and `http://localhost:8000/admin/`.
-
-## Live site
-
-- Storefront: https://researchbyayan.github.io/moon-mart/
-- Shift calendar: https://researchbyayan.github.io/moon-mart/admin/
+The shared app's source is maintained in the companion `moon-mart-shared` project and uses a hosted database. The public edit link should only be shared with people trusted to modify the records.
